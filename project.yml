@@ -1,0 +1,24 @@
+name: ClassroomAISmeksapur
+options:
+  bundleIdPrefix: id.sch.smkn1purwoasri
+  deploymentTarget:
+    iOS: "15.0"
+settings:
+  base:
+    MARKETING_VERSION: "1.0.0"
+    CURRENT_PROJECT_VERSION: "1"
+    PRODUCT_NAME: ClassroomAISmeksapur
+    ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+    CODE_SIGN_STYLE: Manual
+    CODE_SIGNING_ALLOWED: "NO"
+    CODE_SIGNING_REQUIRED: "NO"
+targets:
+  ClassroomAISmeksapur:
+    type: application
+    platform: iOS
+    sources:
+      - path: ClassroomAISmeksapur
+    settings:
+      base:
+        INFOPLIST_FILE: ClassroomAISmeksapur/Info.plist
+        PRODUCT_BUNDLE_IDENTIFIER: id.sch.smkn1purwoasri.classroomai
